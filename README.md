@@ -19,3 +19,9 @@
 ## 兼容与限制
 
 开发基线是 DSH Desktop 0.2.2-rc.3；桌面弹窗仅 Windows。通知点击尝试唤回 DSH，仍受 Windows 前台焦点规则限制。早前反馈的长会话聊天滚动问题尚不能宣称完全根治。插件影响当前 profile 的所有会话，禁用并刷新可回滚。原创游戏 HUD 风格设计，不包含育碧官方美术素材。详情见 `COMPATIBILITY.md`。
+
+## 特别致谢
+
+<h3 align="center">✦ 𝓑𝓞𝓑 ✦</h3>
+
+<p align="center">感谢一路的支持与帮助。</p>
