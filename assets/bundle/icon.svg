@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Tactical HUD skin">
+  <path d="M5 13 L5 5 L13 5" fill="none" stroke="#E06A12" stroke-width="2.2" stroke-linecap="square"/>
+  <path d="M31 13 L31 5 L23 5" fill="none" stroke="#E06A12" stroke-width="2.2" stroke-linecap="square"/>
+  <path d="M13 31 L5 31 L5 23" fill="none" stroke="#E06A12" stroke-width="2.2" stroke-linecap="square"/>
+  <path d="M23 31 L31 31 L31 23" fill="none" stroke="#E06A12" stroke-width="2.2" stroke-linecap="square"/>
+  <path d="M18 14.5 L21.5 18 L18 21.5 L14.5 18 Z" fill="#FF8A33"/>
+  <path d="M12 18 L9 18" stroke="#FF8A33" stroke-width="1.4" stroke-linecap="square"/>
+  <path d="M24 18 L27 18" stroke="#FF8A33" stroke-width="1.4" stroke-linecap="square"/>
+</svg>

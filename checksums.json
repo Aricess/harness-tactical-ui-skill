@@ -1,0 +1,17 @@
+﻿{
+    "assets/bundle/client.js":  "8869e3100dee868fbf68519cac0f895d55af741b4403f2c7969a2540a62b6976",
+    "assets/bundle/cordis.patch.yml":  "4368ac2fe819519c0f6c160d45b97b1ce45f32f0b44393ffedd6d510d05b9e23",
+    "assets/bundle/icon.svg":  "c391f4853973b5d212dbf9b2e5953136772a92a6fcda9bcbc01296c2e8c5160d",
+    "assets/bundle/index.js":  "71fbf4fd211e5f7c9f40ab8b93f16439749a8e3af84a1296d830a4a7490b2827",
+    "assets/bundle/locale/en.json":  "3724355ee8354dc93afb096c2a15cbf3e8b3941b5214e25012407b848ce9037b",
+    "assets/bundle/locale/zh.json":  "571fb7c0da86b79ded58b03aa96c290fe0c0173f0b274677e838a21975fa0f2b",
+    "assets/bundle/notify.ps1":  "a0ea141c7fa32ac2770623fb5ff1613b2a59a9064578175bc3a3aa3b2c23f685",
+    "assets/bundle/package.json":  "7c9b0f4d734c50eae05435e95f996804cc78125461c65c203b945ef2db8ecdd8",
+    "assets/bundle/README.md":  "7b1e670b88c33d35267d1972b88879f1cfc53712195e357189b47812f1d91da8",
+    "assets/rollback/sidebar-depth-before.client.js":  "b45e5cba903a8faeec3e229e07daf33ac018c7579e33b50168d952a5e3f51bbf",
+    "COMPATIBILITY.md":  "a5fe5fb7936b1df4619ded31af67dbe031a7d745c37ca5d239c7a0e983db9762",
+    "README.md":  "292f3d10b6dd08ef7783211f334af53c7c4d90a53a43a3a88e1da895eaa98434",
+    "scripts/Test-Notification.ps1":  "12369b3faac8cada0b3b7fa8d59dd2172556910ea00647d0d793329cc56b0fc7",
+    "scripts/verify.mjs":  "22b0d42131d1cfe40562c4621f78cfe93b3bee2c0e0df27f7ce323cb66ff5bc8",
+    "SKILL.md":  "03b1b97b9af0e42e866284e684e18929265c8ccecdd6ee596e9db62f0ccf7351"
+}

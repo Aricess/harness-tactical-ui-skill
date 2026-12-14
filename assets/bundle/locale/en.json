@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Tactical HUD skin",
+    "description": "Black/orange floating-card UI, static turbulent contours, sidebar depth and a 240ms orange selection fade. Windows desktop notices show orange completed, amber reply required and red-orange failed, each with a 5-second circular countdown and a 35%-alpha circle glyph. Completed and failed notices display elapsed time; desktop copy is Chinese. Affects every session in the profile. Based on DSH Desktop 0.2.2-rc.3; Host changes may require a restart."
+  }
+}
